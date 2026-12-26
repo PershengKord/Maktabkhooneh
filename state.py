@@ -1,4 +1,3 @@
-
 def calculate_total(price, quantity):
 
     """
@@ -12,14 +11,35 @@ def calculate_total(price, quantity):
     if quantity < 0:
         raise ValueError("Quantity cannot be negative")
 
-
     total = price * quantity
-  return total
+    return total
 
 
 price = 100
 quantity = 3
 
-
 print(calculate_total(price, quantity))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
